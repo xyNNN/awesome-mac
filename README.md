@@ -256,6 +256,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **Rime** - Minimalist native macOS PDF reader and study companion with margin notes and focus mode.
   * Website: [github.com/Yvsleyen00941/Rime](https://github.com/Yvsleyen00941/Rime)
   * Download: [Download](https://github.com/Yvsleyen00941/Rime/releases)
+* **Taskstick** - Native macOS app that turns the `- [ ]` checkbox lines in your Markdown notes into a todo list, and writes each tick back to the file.
+  * Website: [taskstick.com](https://taskstick.com/)
+  * Download: [Download](https://taskstick.com/download)
 
 ## Utilities
 *A list of tools to ease up your work with Mac OS X*
