@@ -262,6 +262,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **Meeting Ringer** - Full-screen phone-call-style meeting alerts for Google Meet, Zoom, and Teams so you never miss a call. Free for personal emails, $1/month for work emails.
   * Website: [meetingringer.com](https://meetingringer.com)
   * Releases: [Releases](https://github.com/meetingringer/meetingringer/releases)
+* **Veil** - Focus app that freezes the whole screen over, except the one or two apps you're working in. Free and open source.
+  * Website: [yorben.me/veil](https://yorben.me/veil/)
+  * Releases: [Releases](https://github.com/Yvsleyen00941/Veil/releases)
 
 ## Utilities
 *A list of tools to ease up your work with Mac OS X*
