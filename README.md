@@ -259,6 +259,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **Taskstick** - Native macOS app that turns the `- [ ]` checkbox lines in your Markdown notes into a todo list, and writes each tick back to the file.
   * Website: [taskstick.com](https://taskstick.com/)
   * Download: [Download](https://taskstick.com/download)
+* **Meeting Ringer** - Full-screen phone-call-style meeting alerts for Google Meet, Zoom, and Teams so you never miss a call. Free for personal emails, $1/month for work emails.
+  * Website: [meetingringer.com](https://meetingringer.com)
+  * Releases: [Releases](https://github.com/meetingringer/meetingringer/releases)
 
 ## Utilities
 *A list of tools to ease up your work with Mac OS X*
