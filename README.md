@@ -259,6 +259,8 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **Taskstick** - Native macOS app that turns the `- [ ]` checkbox lines in your Markdown notes into a todo list, and writes each tick back to the file.
   * Website: [taskstick.com](https://taskstick.com/)
   * Download: [Download](https://taskstick.com/download)
+* **Okroh** - Private AI chat app for Mac and Windows that keeps chats and memory encrypted on your computer and works with Claude, GPT and other models.
+  * Website: [okroh.com](https://okroh.com)
 
 ## Utilities
 *A list of tools to ease up your work with Mac OS X*
