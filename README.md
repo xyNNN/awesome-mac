@@ -327,6 +327,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **Mouse Jiggler for Mac** - Menu bar app that keeps your Mac awake, with optional scheduled cursor movement. Free, with an optional one-time PRO upgrade.
   * Website: [mousejigglermac.com](https://mousejigglermac.com/)
   * Mac App Store: [Mac App Store](https://apps.apple.com/app/id6740313656)
+* **Needle** - Shows what's playing in the empty corner beside the Dock, with the album cover. Free and open source.
+  * Website: [yorben.me/needle](https://yorben.me/needle/)
+  * Releases: [Releases](https://github.com/Yvsleyen00941/Needle/releases)
 * **Onyx** - The multifunction Utility.
   * Website: [titanium-software.fr/en/onyx.html](https://www.titanium-software.fr/en/onyx.html)
 * **Pake** - Turn any website into a lightweight Mac app with its own icon, window and Dock entry. Two apps free, then $15 once.
