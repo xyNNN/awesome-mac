@@ -299,6 +299,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
   * Releases: [Releases](https://github.com/yagcioglutoprak/dusty/releases)
 * **Fluid** - Turn Your Favorite Web Apps into Real Mac Apps.
   * Website: [fluidapp.com](http://fluidapp.com)
+* **Frostline** - Lets it snow on your desktop: snow piles up on top of every window, and a little red snowplow comes by to push it off. Also for Windows. Free and open source.
+  * Website: [yorben.me/frostline](https://yorben.me/frostline/)
+  * Releases: [Releases](https://github.com/Yvsleyen00941/Frostline/releases)
 * **Garbage Truck** - Automate emptying of trash on your Mac.
   * Website: [macupdate.com/app/mac/47923/garbage-truck](http://www.macupdate.com/app/mac/47923/garbage-truck)
 * **Glim** - Free, open-source macOS file viewer for Markdown, PDFs, images, JSON, CSV and source code in one workspace.
