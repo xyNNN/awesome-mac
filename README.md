@@ -197,6 +197,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 ## Photo and Video
 *Apps for you to be more creative*
 
+* **CamSwitch** - Record and stream with multiple cameras, capture your screen, and edit recordings on Mac.
+  * Website: [camswitch.app](https://camswitch.app/)
+  * Download: [camswitch.app/download](https://camswitch.app/download/)
 * **Kite** - Design app where your team and AI agents (Claude, ChatGPT, Cursor, Codex) edit the same file, with agents drawing editable layers through a hosted MCP server. Free plan available.
   * Website: [kite.new](https://kite.new/)
   * Download: [kite.new/download](https://kite.new/download)
