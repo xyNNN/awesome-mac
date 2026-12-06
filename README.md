@@ -218,10 +218,10 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 
 ## Productivity
 *Apps to improve your productivity during your day*
+
 * **Knovum** - Local-first AI knowledge workspace that turns your notes, PDFs and recordings into cited answers; offline transcription, speaker labels and burned-in subtitles.
   * Website: [github.com/madebyzan/knovum](https://github.com/madebyzan/knovum)
   * Releases: [Releases](https://github.com/madebyzan/knovum/releases)
-
 * **Screen Break** - Gentle macOS menu bar break reminder with guided full-screen rests, idle reset, and busy auto-defer.
   * Website: [screen-break-mac.netlify.app](https://screen-break-mac.netlify.app/)
 * **Cerebro** - One-input productivity booster.
