@@ -320,6 +320,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **iTerm2** - A terminal emulator for Mac OS X that does amazing things.
   * Website: [iterm2.com](https://www.iterm2.com)
   * Download: [Download](https://iterm2.com/downloads.html)
+* **Klakk** - Adds mechanical keyboard-style typing sounds, with 14 sound packs and adjustable volume. Three-day trial, then US$6.99 once plus applicable tax.
+  * Website: [tryklakk.com/en](https://tryklakk.com/en/)
+  * Download: [Download](https://tryklakk.com/en/download/#website-mac)
 * **Knock** - Unlock your Mac faster and more securely than ever.
   * Website: [knocktounlock.com](http://www.knocktounlock.com)
   * Download: [Download](http://knocktounlock.com/download)
