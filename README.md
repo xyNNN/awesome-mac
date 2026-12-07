@@ -271,6 +271,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **Veil** - Focus app that freezes the whole screen over, except the one or two apps you're working in. Free and open source.
   * Website: [yorben.me/veil](https://yorben.me/veil/)
   * Releases: [Releases](https://github.com/Yvsleyen00941/Veil/releases)
+* **Plainsay** - MIT-licensed native Swift/AppKit menu bar dictation app for Apple silicon Macs (macOS 14+) with free offline Local mode via WhisperKit or FluidAudio Parakeet and optional Cloud mode.
+  * Website: [plainsay.app](https://plainsay.app)
+  * Releases: [Releases](https://github.com/conrader/plainsay/releases)
 
 ## Utilities
 *A list of tools to ease up your work with Mac OS X*
