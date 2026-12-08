@@ -274,6 +274,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **Plainsay** - MIT-licensed native Swift/AppKit menu bar dictation app for Apple silicon Macs (macOS 14+) with free offline Local mode via WhisperKit or FluidAudio Parakeet and optional Cloud mode.
   * Website: [plainsay.app](https://plainsay.app)
   * Releases: [Releases](https://github.com/conrader/plainsay/releases)
+* **Stenografista** - Records calls, then transcribes them, tells speakers apart and writes a summary, all on your Mac.
+  * Website: [stenografista.com](https://stenografista.com)
+  * Releases: [Releases](https://github.com/pantafive/stenografista/releases)
 
 ## Utilities
 *A list of tools to ease up your work with Mac OS X*
