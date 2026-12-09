@@ -277,6 +277,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **Plainsay** - MIT-licensed native Swift/AppKit menu bar dictation app for Apple silicon Macs (macOS 14+) with free offline Local mode via WhisperKit or FluidAudio Parakeet and optional Cloud mode.
   * Website: [plainsay.app](https://plainsay.app)
   * Releases: [Releases](https://github.com/conrader/plainsay/releases)
+* **Stenografista** - Records calls, then transcribes them, tells speakers apart and writes a summary, all on your Mac.
+  * Website: [stenografista.com](https://stenografista.com)
+  * Releases: [Releases](https://github.com/pantafive/stenografista/releases)
 
 ## Utilities
 *A list of tools to ease up your work with Mac OS X*
@@ -309,6 +312,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **Dusty** - A free, open-source menu bar cleaner for safe macOS caches, logs, and developer artifacts.
   * Website: [github.com/yagcioglutoprak/dusty](https://github.com/yagcioglutoprak/dusty)
   * Releases: [Releases](https://github.com/yagcioglutoprak/dusty/releases)
+* **Fader** - Menu bar mixer that sets the volume and output device for each app separately.
+  * Website: [fader.pantafive.dev](https://fader.pantafive.dev)
+  * Releases: [Releases](https://github.com/pantafive/fader/releases)
 * **Fluid** - Turn Your Favorite Web Apps into Real Mac Apps.
   * Website: [fluidapp.com](http://fluidapp.com)
 * **Frostline** - Lets it snow on your desktop: snow piles up on top of every window, and a little red snowplow comes by to push it off. Also for Windows. Free and open source.
