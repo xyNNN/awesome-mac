@@ -280,6 +280,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **Stenografista** - Records calls, then transcribes them, tells speakers apart and writes a summary, all on your Mac.
   * Website: [stenografista.com](https://stenografista.com)
   * Releases: [Releases](https://github.com/pantafive/stenografista/releases)
+* **Hup** - A little study buddy who climbs onto your browser when TikTok, Instagram or YouTube Shorts is in front, and smashes the tab shut if you keep scrolling. Free and open source, also for Windows.
+  * Website: [yorben.me/hup](https://yorben.me/hup/)
+  * Releases: [Releases](https://github.com/Yvsleyen00941/Hup/releases)
 
 ## Utilities
 *A list of tools to ease up your work with Mac OS X*
