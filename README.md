@@ -424,6 +424,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
   * Releases: [Releases](https://github.com/tamia6/AppDuo/releases)
 * **Multimeter** - Live menu bar meters for battery, watts, CPU, network, timers and your own numbers, drawn as gauges, LCD digits or sparklines. $19.99 once.
   * Website: [multimeterapp.com](https://multimeterapp.com)
+* **VoxtMini** - Open-source (Apache-2.0) local macOS voice input app powered by on-device models to transcribe, translate, and rewrite directly at your cursor in any app.
+  * Website: [actnow.dev/voxtmini](https://actnow.dev/voxtmini)
+  * GitHub: [hehehai/VoxtMini](https://github.com/hehehai/VoxtMini)
 
 ## Security
 *Encryption, Password Manager and other tools for your safety*
