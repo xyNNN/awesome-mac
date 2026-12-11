@@ -389,6 +389,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **Thrum** - Adds haptic feedback to the MacBook trackpad as you scroll, pinch and swipe.
   * Website: [nazaroff.studio/thrum](https://nazaroff.studio/thrum)
   * Releases: [Releases](https://github.com/aonetimeusername/thrum/releases)
+* **Timbre** - Menu bar app that tunes everything the Mac plays separately for its built-in speakers, headphones and external speakers.
+  * Website: [nazaroff.studio/timbre](https://nazaroff.studio/timbre)
+  * Releases: [Releases](https://github.com/aonetimeusername/timbre/releases)
 * **TripleClick** - Free, open source menu bar app that turns a three-finger trackpad click into a middle click.
   * Website: [github.com/wilu222/tripleclick](https://github.com/wilu222/tripleclick)
   * Releases: [Releases](https://github.com/wilu222/tripleclick/releases)
