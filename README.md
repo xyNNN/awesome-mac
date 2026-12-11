@@ -292,6 +292,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 ## Utilities
 *A list of tools to ease up your work with Mac OS X*
 
+* **Agent Cat** - Free menu bar app that monitors token usage, model usage, remaining limits, and reset times across local AI coding agents.
+  * Website: [agentcat.app](https://agentcat.app/)
+  * Mac App Store: [Mac App Store](https://apps.apple.com/app/agentcat/id6769434137?mt=12)
 * **Alfred** - Search your Mac and the web effortlessly, and control your Mac using customised actions with the Alfred.
   * Website: [alfredapp.com](https://www.alfredapp.com/)
   * Mac App Store: [Mac App Store](https://apps.apple.com/us/app/alfred/id405843582?mt=12)
