@@ -285,6 +285,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **Hup** - A little study buddy who climbs onto your browser when TikTok, Instagram or YouTube Shorts is in front, and smashes the tab shut if you keep scrolling. Free and open source, also for Windows.
   * Website: [yorben.me/hup](https://yorben.me/hup/)
   * Releases: [Releases](https://github.com/Yvsleyen00941/Hup/releases)
+* **Slashtype** - Native Swift menu bar text expander that types shortcuts in any Mac app, Terminal, and Screen Sharing. Free on one Mac, $39 once for cloud sync across Macs.
+  * Website: [slashtype.co](https://slashtype.co)
+  * Download: [Download](https://slashtype.co/download/Slashtype.dmg)
 
 ## Utilities
 *A list of tools to ease up your work with Mac OS X*
