@@ -386,6 +386,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **Teclo** - Plays a mechanical keyboard sound for every key you press in any app, from the menu bar. Paid, with a 7-day free trial.
   * Website: [teclo.app](https://teclo.app)
   * Download: [Download](https://teclo.app/download/Teclo.dmg)
+* **Thrum** - Adds haptic feedback to the MacBook trackpad as you scroll, pinch and swipe.
+  * Website: [nazaroff.studio/thrum](https://nazaroff.studio/thrum)
+  * Releases: [Releases](https://github.com/aonetimeusername/thrum/releases)
 * **TripleClick** - Free, open source menu bar app that turns a three-finger trackpad click into a middle click.
   * Website: [github.com/wilu222/tripleclick](https://github.com/wilu222/tripleclick)
   * Releases: [Releases](https://github.com/wilu222/tripleclick/releases)
