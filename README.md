@@ -398,6 +398,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **usage** - Claude Code and Codex quota pinned to the menu bar, with burn-rate predictions and offline HTML reports.
   * Website: [github.com/aqua5230/usage](https://github.com/aqua5230/usage)
   * Releases: [Releases](https://github.com/aqua5230/usage/releases)
+* **Velvane** - Live wallpaper for the Mac, with clocks, text and pictures you can place on the desktop.
+  * Website: [github.com/aonetimeusername/velvane](https://github.com/aonetimeusername/velvane)
+  * Releases: [Releases](https://github.com/aonetimeusername/velvane/releases)
 * **Kap** - Kap. Capture your screen
   * Website: [getkap.co](https://getkap.co/)
   * Releases: [Releases](https://github.com/wulkano/kap/releases)
