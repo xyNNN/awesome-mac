@@ -392,12 +392,21 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **Teclo** - Plays a mechanical keyboard sound for every key you press in any app, from the menu bar. Paid, with a 7-day free trial.
   * Website: [teclo.app](https://teclo.app)
   * Download: [Download](https://teclo.app/download/Teclo.dmg)
+* **Thrum** - Adds haptic feedback to the MacBook trackpad as you scroll, pinch and swipe.
+  * Website: [nazaroff.studio/thrum](https://nazaroff.studio/thrum)
+  * Releases: [Releases](https://github.com/aonetimeusername/thrum/releases)
+* **Timbre** - Menu bar app that tunes everything the Mac plays separately for its built-in speakers, headphones and external speakers.
+  * Website: [nazaroff.studio/timbre](https://nazaroff.studio/timbre)
+  * Releases: [Releases](https://github.com/aonetimeusername/timbre/releases)
 * **TripleClick** - Free, open source menu bar app that turns a three-finger trackpad click into a middle click.
   * Website: [github.com/wilu222/tripleclick](https://github.com/wilu222/tripleclick)
   * Releases: [Releases](https://github.com/wilu222/tripleclick/releases)
 * **usage** - Claude Code and Codex quota pinned to the menu bar, with burn-rate predictions and offline HTML reports.
   * Website: [github.com/aqua5230/usage](https://github.com/aqua5230/usage)
   * Releases: [Releases](https://github.com/aqua5230/usage/releases)
+* **Velvane** - Live wallpaper for the Mac, with clocks, text and pictures you can place on the desktop.
+  * Website: [github.com/aonetimeusername/velvane](https://github.com/aonetimeusername/velvane)
+  * Releases: [Releases](https://github.com/aonetimeusername/velvane/releases)
 * **Kap** - Kap. Capture your screen
   * Website: [getkap.co](https://getkap.co/)
   * Releases: [Releases](https://github.com/wulkano/kap/releases)
