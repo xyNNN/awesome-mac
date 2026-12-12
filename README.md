@@ -187,13 +187,13 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
   * Mac App Store: [Mac App Store](https://apps.apple.com/us/app/cadence-weekly-planner/id6788758180?mt=12)
 * **HULOG** - A Mac and iOS app for quickly taking timestamped notes during meetings or oncall incidents.
   * Website: [hulog.reichel.dev](https://hulog.reichel.dev)
-* **Sticki.ly** - One sticky note, synced across every device you own. Each sticki holds text plus one attached file and lives in the menu bar, in five paper colors. From $9.99/month.
+* **Stickily** - One sticky note, synced across every device you own. Each sticki holds text plus one attached file and lives in the menu bar, in five paper colors. From $2.99/month.
   * Website: [bravely.dev/stickily](https://bravely.dev/stickily)
   * Download: [Download](https://bravely.dev/downloads/Stickily.dmg)
 * **Taskade** - Beautiful task lists, notes and team workspaces on your Mac.
   * Website: [taskade.com](https://www.taskade.com/)
   * Mac App Store: [Mac App Store](https://apps.apple.com/us/app/taskade-ai-productivity-hub/id1490048917?mt=12)
-* **Todoing.ly** - Task manager with plain-English input, repeating tasks, subtasks, shared projects and list or kanban board views, synced across your devices. From $9.99/month.
+* **Todoingly** - Task manager with plain-English input, repeating tasks, subtasks, shared projects and list or kanban board views, synced across your devices. From $9.99/month.
   * Website: [bravely.dev/todoingly](https://bravely.dev/todoingly)
   * Download: [Download](https://bravely.dev/downloads/Todoingly.dmg)
 
@@ -398,7 +398,7 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **Kap** - Kap. Capture your screen
   * Website: [getkap.co](https://getkap.co/)
   * Releases: [Releases](https://github.com/wulkano/kap/releases)
-* **PrintScreen.ly** - Region, window, full-screen and scrolling screenshots, plus screen recording to MP4, markup, copying text out of a screenshot and a synced library. From $9.99/month.
+* **PrintScreenly** - Region, window, full-screen and scrolling screenshots, plus screen recording to MP4, markup, copying text out of a screenshot and a synced library. From $2.99/month.
   * Website: [bravely.dev/printscreenly](https://bravely.dev/printscreenly)
   * Download: [Download](https://bravely.dev/downloads/PrintScreenly.dmg)
 * **Muzzle** - A simple mac app to silence embarrassing notifications while screensharing.
@@ -464,7 +464,7 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **LocArk** - Local-first workspace for offline Markdown notes and password records, with optional Pro boards and mind maps.
   * Website: [locark.com](https://locark.com/)
   * Mac App Store: [Mac App Store](https://apps.apple.com/us/app/locark-private-workspace/id6762795586)
-* **Markd.ly** - Native markdown editor with live preview, Mermaid diagrams and math, and HTML, PDF, Word, EPUB and slide export. $19.99 once.
+* **Markdly** - Native markdown editor with live preview, Mermaid diagrams and math, and HTML, PDF, Word, EPUB and slide export. $19.99 once.
   * Website: [bravely.dev/markdly](https://bravely.dev/markdly)
   * Download: [Download](https://bravely.dev/downloads/Markdly.dmg)
 * **MiaoYan** - Lightweight Markdown notebook that keeps notes as plain files in a folder you choose, with split preview, LaTeX, Mermaid and slides.
