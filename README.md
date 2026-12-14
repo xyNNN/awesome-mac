@@ -502,6 +502,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **Sublime Text 4** - A sophisticated text editor for code, markup and prose.
   * Website: [sublimetext.com](https://www.sublimetext.com/)
   * Download: [Download](https://www.sublimetext.com/download)
+* **Textida** - Text editor that opens logs larger than RAM and shows JSON, XML and YAML as a tree. Open source.
+  * Website: [textida.nks-hub.cz](https://textida.nks-hub.cz/en/)
+  * Releases: [Releases](https://github.com/nks-hub/textida/releases)
 * **TextMate** - The Missing Editor for Mac OS X.
   * Website: [macromates.com](https://macromates.com)
   * Download: [Download](https://macromates.com/download)
