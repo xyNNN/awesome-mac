@@ -492,6 +492,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **LocArk** - Local-first workspace for offline Markdown notes and password records, with optional Pro boards and mind maps.
   * Website: [locark.com](https://locark.com/)
   * Mac App Store: [Mac App Store](https://apps.apple.com/us/app/locark-private-workspace/id6762795586)
+* **MacPad** - Native tabbed editor with draft recovery, pinned notes and Windows Notepad-style controls. Open source, Apple silicon.
+  * Website: [github.com/nks-hub/nks-macpad](https://github.com/nks-hub/nks-macpad)
+  * Releases: [Releases](https://github.com/nks-hub/nks-macpad/releases)
 * **Markdly** - Native markdown editor with live preview, Mermaid diagrams and math, and HTML, PDF, Word, EPUB and slide export. $19.99 once.
   * Website: [bravely.dev/markdly](https://bravely.dev/markdly)
   * Download: [Download](https://bravely.dev/downloads/Markdly.dmg)
