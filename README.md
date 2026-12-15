@@ -203,6 +203,8 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **CamSwitch** - Record and stream with multiple cameras, capture your screen, and edit recordings on Mac.
   * Website: [camswitch.app](https://camswitch.app/)
   * Download: [camswitch.app/download](https://camswitch.app/download/)
+* **Carousel Studio** - Pay once ($19 launch price), no subscription. Turns a topic into a researched, designed Instagram carousel and 9:16 reel, generated on your Mac with your own AI key.
+  * Website: [carousel-studio.richexplorer.com](https://carousel-studio.richexplorer.com/)
 * **Kite** - Design app where your team and AI agents (Claude, ChatGPT, Cursor, Codex) edit the same file, with agents drawing editable layers through a hosted MCP server. Free plan available.
   * Website: [kite.new](https://kite.new/)
   * Download: [kite.new/download](https://kite.new/download)
