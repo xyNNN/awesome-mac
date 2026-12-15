@@ -215,6 +215,8 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
   * Mac App Store: [Mac App Store](https://apps.apple.com/app/louppe/id6820131477)
 * **OrkasVideoStudio** - MIT-licensed, local-first CLI and MCP toolkit for coding agents to compose and edit videos from editable plan.json timelines.
   * Website: [github.com/Orkas-AI/Orkas-VideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio)
+* **VibeRoll** - Pay once ($29), no subscription. Edits a raw talking-head video into a vertical reel with word-synced captions, b-roll and cut silences, running locally on your Mac.
+  * Website: [viberoll.richexplorer.com](https://viberoll.richexplorer.com/)
 * **XShots** - Design and localize store screenshot sets on one Mac canvas and export them in batches. Paid after a three-day trial.
   * Website: [selfark.com/xshots](https://selfark.com/xshots/)
   * Mac App Store: [Mac App Store](https://apps.apple.com/app/id6789394140)
