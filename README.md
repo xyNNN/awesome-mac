@@ -203,6 +203,8 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **CamSwitch** - Record and stream with multiple cameras, capture your screen, and edit recordings on Mac.
   * Website: [camswitch.app](https://camswitch.app/)
   * Download: [camswitch.app/download](https://camswitch.app/download/)
+* **Carousel Studio** - Pay once ($19 launch price), no subscription. Turns a topic into a researched, designed Instagram carousel and 9:16 reel, generated on your Mac with your own AI key.
+  * Website: [carousel-studio.richexplorer.com](https://carousel-studio.richexplorer.com/)
 * **Kite** - Design app where your team and AI agents (Claude, ChatGPT, Cursor, Codex) edit the same file, with agents drawing editable layers through a hosted MCP server. Free plan available.
   * Website: [kite.new](https://kite.new/)
   * Download: [kite.new/download](https://kite.new/download)
@@ -213,6 +215,8 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
   * Mac App Store: [Mac App Store](https://apps.apple.com/app/louppe/id6820131477)
 * **OrkasVideoStudio** - MIT-licensed, local-first CLI and MCP toolkit for coding agents to compose and edit videos from editable plan.json timelines.
   * Website: [github.com/Orkas-AI/Orkas-VideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio)
+* **VibeRoll** - Pay once ($29), no subscription. Edits a raw talking-head video into a vertical reel with word-synced captions, b-roll and cut silences, running locally on your Mac.
+  * Website: [viberoll.richexplorer.com](https://viberoll.richexplorer.com/)
 * **XShots** - Design and localize store screenshot sets on one Mac canvas and export them in batches. Paid after a three-day trial.
   * Website: [selfark.com/xshots](https://selfark.com/xshots/)
   * Mac App Store: [Mac App Store](https://apps.apple.com/app/id6789394140)
