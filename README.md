@@ -167,6 +167,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **Nimbus** - Standalone IRCCloud client for OS X.
   * Website: [github.com/jnordberg/irccloudapp](https://github.com/jnordberg/irccloudapp)
   * Releases: [Releases](https://github.com/jnordberg/irccloudapp/releases)
+* **OwnTalk** - Nextcloud Talk client for chat and calls, with accounts on several Nextcloud servers.
+  * Website: [github.com/nks-hub/nks-nextcloud-talk](https://github.com/nks-hub/nks-nextcloud-talk)
+  * Releases: [Releases](https://github.com/nks-hub/nks-nextcloud-talk/releases)
 * **Slack** - A messaging app for teams.
   * Website: [slack.com](https://slack.com/)
   * Mac App Store: [Mac App Store](https://apps.apple.com/us/app/slack-for-desktop/id803453959?mt=12)
