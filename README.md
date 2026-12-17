@@ -55,6 +55,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
   * Releases: [Releases](https://github.com/gitemre/device-hub-pro/releases)
 * **Kilobat CLI** - macOS command-line network diagnostics and monitoring with JSON output and a local MCP server.
   * Website: [github.com/seifip/kilobat-cli](https://github.com/seifip/kilobat-cli)
+* **NKS WebDev Console** - Local web development environment that runs Apache, PHP, MySQL or MariaDB, SSL certificates and .test domains for each site.
+  * Website: [github.com/nks-hub/webdev-console](https://github.com/nks-hub/webdev-console)
+  * Releases: [Releases](https://github.com/nks-hub/webdev-console/releases)
 * **Oh My Android** - Free, open source control panel for the Android Emulator and adb devices, with an MCP server.
   * Website: [github.com/ateymoori/oh-my-android](https://github.com/ateymoori/oh-my-android)
   * Releases: [Releases](https://github.com/ateymoori/oh-my-android/releases)
