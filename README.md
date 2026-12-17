@@ -307,6 +307,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
   * Download: [Download](https://pineshortcut.com/en/download)
 * **LofiHood** - Lofi player in the menu bar with seven painted places that follow your Mac's clock; click the scene to add rain, vinyl, candle or wind under the music, or start a 25-minute focus session. Free to try, Pro is a one-time purchase.
   * Website: [lofihood.com](https://lofihood.com/)
+* **OwnNotes** - Nextcloud Notes client that keeps notes available offline and syncs them as Markdown files.
+  * Website: [ownnotes.nks-hub.cz](https://ownnotes.nks-hub.cz/en/)
+  * Releases: [Releases](https://github.com/nks-hub/ownnotes/releases)
 
 ## Utilities
 *A list of tools to ease up your work with Mac OS X*
