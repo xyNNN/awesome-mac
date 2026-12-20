@@ -1,5 +1,7 @@
 name: add-drawmini
 on:
+  push:
+    branches: [add-drawmini]
   workflow_dispatch:
 permissions:
   contents: write
@@ -17,7 +19,7 @@ jobs:
           p = pathlib.Path('README.md')
           t = p.read_text()
           if 'drawmini' in t.lower():
-              sys.exit('already present')
+              print('already present'); sys.exit(0)
           anchor = '## Photo and Video\n*Apps for you to be more creative*\n'
           entry = '\n* **DrawMini** - Free browser drawing app with the Windows 11 Paint layout, for Mac users without Windows. No account and no AI features.\n  * Website: [drawmini.com](https://drawmini.com)\n'
           if anchor not in t:
@@ -30,6 +32,7 @@ jobs:
           git config user.name "KrystianKu"
           git config user.email "25530404+KrystianKu@users.noreply.github.com"
           git add -A
+          if git diff --cached --quiet; then echo "no changes"; exit 0; fi
           git diff --cached --stat
           git commit -m "Add DrawMini"
           git push origin add-drawmini
