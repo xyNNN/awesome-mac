@@ -69,6 +69,8 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **Tintpad** - Free, open source menu bar launcher that opens your terminal at a repo with a coding agent already running.
   * Website: [github.com/sorkila/tintpad](https://github.com/sorkila/tintpad)
   * Releases: [Releases](https://github.com/sorkila/tintpad/releases)
+* **Universal Computer Use (UCU)** - Apache-2.0 macOS MCP server that lets Claude Code, Codex, opencode and other agents read, click and type in Mac apps. Most actions run in the background without moving the pointer.
+  * Website: [github.com/betoxf/universal-computer-use](https://github.com/betoxf/universal-computer-use)
 
 ## E-Mail
 *Programs which are used to access and manage a user's email*
