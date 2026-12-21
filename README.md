@@ -448,6 +448,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **usage** - Claude Code and Codex quota pinned to the menu bar, with burn-rate predictions and offline HTML reports.
   * Website: [github.com/aqua5230/usage](https://github.com/aqua5230/usage)
   * Releases: [Releases](https://github.com/aqua5230/usage/releases)
+* **Usagebar** - Free native macOS menu bar app that shows Claude Code, Codex, Cursor, Kimi Code, z.ai, Qwen and DeepSeek usage limits, plus when they reset.
+  * Website: [bullfighterstudio.com/usagebar](https://bullfighterstudio.com/usagebar)
+  * Releases: [Releases](https://github.com/betoxf/Usagebar/releases)
 * **Velvane** - Live wallpaper for the Mac, with clocks, text and pictures you can place on the desktop.
   * Website: [github.com/aonetimeusername/velvane](https://github.com/aonetimeusername/velvane)
   * Releases: [Releases](https://github.com/aonetimeusername/velvane/releases)
