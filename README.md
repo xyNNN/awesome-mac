@@ -400,6 +400,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **MacOSCleaner** - Free native cleaner and app uninstaller for Apple Silicon that shows everything before deleting. Source available (GPLv3 + Commons Clause).
   * Website: [alextkdev.github.io/MacOSCleaner](https://alextkdev.github.io/MacOSCleaner/)
   * Releases: [Releases](https://github.com/AlexTkDev/MacOSCleaner/releases)
+* **MagicInput** - Share one keyboard and mouse between a Mac and a Windows PC, or two Macs, by moving the pointer past the screen edge, with clipboard sync and file transfer. Free for personal use.
+  * Website: [bullfighterstudio.com/magicinput](https://bullfighterstudio.com/magicinput)
+  * Releases: [Releases](https://github.com/betoxf/Magicinput/releases)
 * **Mole** - Native cleaner for caches and app leftovers, uninstaller and disk analyzer that lists everything before deleting. One-time purchase, with a free open-source CLI.
   * Website: [mole.fit](https://mole.fit)
   * Download: [Download](https://mole.fit/Mole.dmg)
