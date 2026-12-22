@@ -211,6 +211,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 ## Photo and Video
 *Apps for you to be more creative*
 
+* **DrawMini** - Free browser drawing app with the Windows 11 Paint layout, for Mac users without Windows. No account and no AI features.
+  * Website: [drawmini.com](https://drawmini.com)
+
 * **CamSwitch** - Record and stream with multiple cameras, capture your screen, and edit recordings on Mac.
   * Website: [camswitch.app](https://camswitch.app/)
   * Download: [camswitch.app/download](https://camswitch.app/download/)
