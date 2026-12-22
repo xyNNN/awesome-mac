@@ -66,6 +66,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
   * Download: [Download](https://www.postman.com/downloads/)
 * **PSequel** - A PostgreSQL GUI Tool for Mac OS X.
   * Website: [psequel.com](http://www.psequel.com)
+* **Superagent** - Free, MIT-licensed app that runs Claude Code, Codex and Antigravity agents in parallel, each on its own git worktree, with a built-in browser and an iOS Simulator pane. Windows version in beta.
+  * Website: [superagent.computer](https://superagent.computer)
+  * Releases: [Releases](https://github.com/pungme/superagent-desktop/releases)
 * **Tintpad** - Free, open source menu bar launcher that opens your terminal at a repo with a coding agent already running.
   * Website: [github.com/sorkila/tintpad](https://github.com/sorkila/tintpad)
   * Releases: [Releases](https://github.com/sorkila/tintpad/releases)
