@@ -320,6 +320,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **OwnNotes** - Nextcloud Notes client that keeps notes available offline and syncs them as Markdown files.
   * Website: [ownnotes.nks-hub.cz](https://ownnotes.nks-hub.cz/en/)
   * Releases: [Releases](https://github.com/nks-hub/ownnotes/releases)
+* **Foca** - Pomodoro timer for Mac with ambient sounds for focus and guided stretch breaks.
+  * Website: [foca.work](https://foca.work/)
+  * Mac App Store: [Mac App Store](https://apps.apple.com/us/app/focus-pomodoro-timer-foca/id1526204217?platform=mac)
 
 ## Utilities
 *A list of tools to ease up your work with Mac OS X*
