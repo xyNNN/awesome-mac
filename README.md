@@ -279,6 +279,8 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **SayCopyPaste** - Dictation that lands on your clipboard: hold your key, talk, let go, and paste the words anywhere. Nothing is auto-pasted. From $9.99/month.
   * Website: [bravely.dev/saycopypaste](https://bravely.dev/saycopypaste)
   * Download: [Download](https://bravely.dev/downloads/SayCopyPaste.dmg)
+* **shepetal** - Dictation for the Mac. Hold a key, talk, and the text goes where the cursor is in any app. It also takes meeting notes, and speech recognition runs on the Mac.
+  * Website: [shepetal.app](https://shepetal.app)
 * **SupaSidebar** - Arc-like sidebar for all browsers. View or fuzzy search open tabs and bookmarks across browsers, one shortcut away. Free version available.
   * Website: [supasidebar.com](https://supasidebar.com)
   * Releases: [Releases](https://github.com/auspy/supasidebar-updates/releases)
