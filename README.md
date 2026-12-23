@@ -284,6 +284,8 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
   * Download: [Download](https://bravely.dev/downloads/SayCopyPaste.dmg)
 * **shepetal** - Dictation for the Mac. Hold a key, talk, and the text goes where the cursor is in any app. It also takes meeting notes, and speech recognition runs on the Mac.
   * Website: [shepetal.app](https://shepetal.app)
+* **Cue Office** - Unified desktop Office and PDF suite for macOS supporting DOCX, XLSX, PPTX, and PDF viewing on the free tier, with Premium editing, export, AI sidebar, and advanced PDF tools.
+  * Website: [cueoffice.ai](https://cueoffice.ai/)
 * **SupaSidebar** - Arc-like sidebar for all browsers. View or fuzzy search open tabs and bookmarks across browsers, one shortcut away. Free version available.
   * Website: [supasidebar.com](https://supasidebar.com)
   * Releases: [Releases](https://github.com/auspy/supasidebar-updates/releases)
