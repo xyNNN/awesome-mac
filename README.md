@@ -169,6 +169,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 ## Messaging
 *Apps to communicate with other human beings*
 
+* **Alook** - Open-source team and community chat app with unlimited channels, DMs, zero per-seat fees, and optional local coding agent rooms.
+  * Website: [alook.ai](https://alook.ai)
+  * Releases: [Releases](https://github.com/alookai/alook/releases)
 * **ChitChat** - Unofficial Desktop client for WhatsApp.
   * Website: [github.com/stonesam92/ChitChat](https://github.com/stonesam92/ChitChat)
   * Releases: [Releases](https://github.com/stonesam92/ChitChat/releases)
