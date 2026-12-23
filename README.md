@@ -220,6 +220,8 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **DESIGN:OS Studio** - Free native design editor written in Rust that opens and saves .fig files on your Mac, with a local MCP server so coding agents can edit the open file. Source-available (PolyForm Shield).
   * Website: [jangtrinh.github.io/design-os-studio](https://jangtrinh.github.io/design-os-studio/)
   * Releases: [github.com/jangtrinh/design-os-studio/releases](https://github.com/jangtrinh/design-os-studio/releases)
+* **Carousel Studio** - Turns a topic into a researched, designed Instagram carousel and 9:16 reel, generated on your Mac with your own AI key. Paid, one-time purchase.
+  * Website: [carousel-studio.richexplorer.com](https://carousel-studio.richexplorer.com/)
 * **Kite** - Design app where your team and AI agents (Claude, ChatGPT, Cursor, Codex) edit the same file, with agents drawing editable layers through a hosted MCP server. Free plan available.
   * Website: [kite.new](https://kite.new/)
   * Download: [kite.new/download](https://kite.new/download)
