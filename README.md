@@ -431,6 +431,8 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **Paste** - Keep track of your clipboard.
   * Website: [pasteapp.me](http://pasteapp.me/)
   * Download: [Download](https://pasteapp.io/download)
+* **Remio** - Remote desktop for reaching this Mac from an iPhone, iPad, Android device or another computer. Closed source; free, with a paid Pro tier.
+  * Website: [remio.net](https://remio.net)
 * **Reroute** - Link router that acts as the default browser and opens each link in the browser its per-site rule picks; links with no rule bring up a small picker. $1.99 once.
   * Website: [reroute.korchasa.dev](https://reroute.korchasa.dev/)
   * Mac App Store: [Mac App Store](https://apps.apple.com/app/id6781828998?mt=12)
