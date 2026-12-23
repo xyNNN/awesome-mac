@@ -201,7 +201,7 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **Stickily** - One sticky note, synced across every device you own. Each sticki holds text plus one attached file and lives in the menu bar, in five paper colors. From $2.99/month.
   * Website: [bravely.dev/stickily](https://bravely.dev/stickily)
   * Download: [Download](https://bravely.dev/downloads/Stickily.dmg)
-* **Taskade** - Beautiful task lists, notes and team workspaces on your Mac.
+* **Taskade** - Workspace for projects, AI agents and automations, with a Mac app.
   * Website: [taskade.com](https://www.taskade.com/)
   * Mac App Store: [Mac App Store](https://apps.apple.com/us/app/taskade-ai-productivity-hub/id1490048917?mt=12)
 * **Todoingly** - Task manager with plain-English input, repeating tasks, subtasks, shared projects and list or kanban board views, synced across your devices. From $9.99/month.
