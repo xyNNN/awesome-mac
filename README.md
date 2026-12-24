@@ -336,6 +336,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
   * Website: [foca.work](https://foca.work/)
   * Mac App Store: [Mac App Store](https://apps.apple.com/us/app/focus-pomodoro-timer-foca/id1526204217?platform=mac)
 
+* **AiBOX** - Portable single-file installer that downloads, verifies, and configures 48 desktop AI apps on macOS.
+  * Website: [aibox.im](https://aibox.im/)
+
 ## Utilities
 *A list of tools to ease up your work with Mac OS X*
 
