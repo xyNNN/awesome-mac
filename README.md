@@ -408,6 +408,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **HyperDock** - Windows 7 style preview of open windows/applications and more.
   * Website: [bahoom.com/hyperdock](https://bahoom.com/hyperdock/)
   * Download: [Download](https://bahoom.com/hyperdock/download)
+* **IdleScreen** - Free, open-source screen saver that draws procedural scenes or a live camera as animated characters. macOS 26+, Apple silicon.
+  * Website: [idlescreen.codeswhat.com](https://idlescreen.codeswhat.com)
+  * Releases: [Releases](https://github.com/CodesWhat/idlescreen/releases)
 * **Iruka** - Native file manager with dual panes, previews, and a terminal that follows your folder. Paid, with a 30-day free trial.
   * Website: [iruka.sh](https://iruka.sh)
 * **iTerm2** - A terminal emulator for Mac OS X that does amazing things.
