@@ -335,6 +335,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **Foca** - Pomodoro timer for Mac with ambient sounds for focus and guided stretch breaks.
   * Website: [foca.work](https://foca.work/)
   * Mac App Store: [Mac App Store](https://apps.apple.com/us/app/focus-pomodoro-timer-foca/id1526204217?platform=mac)
+* **Mouthtype** - Open-source push-to-talk dictation that transcribes on your Mac and pastes into the current app. macOS 26+, Apple silicon.
+  * Website: [mouthtype.app](https://mouthtype.app)
+  * Releases: [Releases](https://github.com/CodesWhat/mouthtype/releases)
 
 ## Utilities
 *A list of tools to ease up your work with Mac OS X*
