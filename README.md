@@ -452,6 +452,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **Paste** - Keep track of your clipboard.
   * Website: [pasteapp.me](http://pasteapp.me/)
   * Download: [Download](https://pasteapp.io/download)
+* **Proxy Workbench** - Free, open-source VPN and free proxy utility that checks public server connections locally (Apple silicon and Intel).
+  * Website: [proxyworkbench.com](https://proxyworkbench.com/)
+  * Releases: [Releases](https://github.com/DavidVoitenko/proxy-workbench/releases)
 * **Remio** - Remote desktop for reaching this Mac from an iPhone, iPad, Android device or another computer. Closed source; free, with a paid Pro tier.
   * Website: [remio.net](https://remio.net)
 * **Reroute** - Link router that acts as the default browser and opens each link in the browser its per-site rule picks; links with no rule bring up a small picker. $1.99 once.
