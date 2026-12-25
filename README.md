@@ -53,6 +53,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **Device Hub Pro** - Free, open source app to manage and mirror Android emulators, Android phones and iOS simulators side by side.
   * Website: [github.com/gitemre/device-hub-pro](https://github.com/gitemre/device-hub-pro)
   * Releases: [Releases](https://github.com/gitemre/device-hub-pro/releases)
+* **Gitika** - Free, open source menu bar app for the GitHub and GitLab notifications that still need you. It also wakes Claude Code and Codex on reviews and failed checks of their GitHub pull requests.
+  * Website: [gitika.app](https://gitika.app)
+  * Releases: [Releases](https://github.com/pantafive/gitika/releases)
 * **Kilobat CLI** - macOS command-line network diagnostics and monitoring with JSON output and a local MCP server.
   * Website: [github.com/seifip/kilobat-cli](https://github.com/seifip/kilobat-cli)
 * **NKS WebDev Console** - Local web development environment that runs Apache, PHP, MySQL or MariaDB, SSL certificates and .test domains for each site.
