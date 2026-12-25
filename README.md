@@ -465,6 +465,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **SnapHotkey** - Map keyboard shortcuts directly to specific Mac apps for instant one-keypress access. Features left/right modifier distinction, toggle show/hide, and same-app multi-window cycling.
   * Website: [snaphotkey.com](https://snaphotkey.com)
   * Download: [Download](https://www.snaphotkey.com/en/download)
+* **SpotRoute** - Route Mac apps to different audio outputs and adjust their volume separately. Free for up to three apps on macOS 14.2 or later.
+  * Website: [xyzizm.github.io/spotroute-core](https://xyzizm.github.io/spotroute-core/)
+  * Releases: [Releases](https://github.com/xyzizm/spotroute-core/releases)
 * **Sundown** - Warms and dims your Mac display on a schedule, from the menu bar.
   * Website: [trysundown.com](https://trysundown.com)
   * Download: [Download](https://trysundown.com/Sundown.dmg)
