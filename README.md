@@ -337,6 +337,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **Foca** - Pomodoro timer for Mac with ambient sounds for focus and guided stretch breaks.
   * Website: [foca.work](https://foca.work/)
   * Mac App Store: [Mac App Store](https://apps.apple.com/us/app/focus-pomodoro-timer-foca/id1526204217?platform=mac)
+* **Mouthtype** - Open-source push-to-talk dictation that transcribes on your Mac and pastes into the current app. macOS 26+, Apple silicon.
+  * Website: [mouthtype.app](https://mouthtype.app)
+  * Releases: [Releases](https://github.com/CodesWhat/mouthtype/releases)
 
 ## Utilities
 *A list of tools to ease up your work with Mac OS X*
@@ -380,6 +383,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **Cmdr** - Damn fast and feature-rich two-pane file manager in the spirit of Total Commander, with _optional_ AI features. Free for personal use. Source available.
   * Website: [getcmdr.com?r=ghamx](https://getcmdr.com?r=ghamx)
   * Download: [Download](https://getcmdr.com/download)
+* **Dilated** - Free, open-source menu bar app that keeps your Mac awake with timers, triggers and a CLI. macOS 26+, Apple silicon.
+  * Website: [dilated.app](https://dilated.app)
+  * Releases: [Releases](https://github.com/CodesWhat/dilated/releases)
 * **Diskaroo** - Treemap and sunburst disk space visualizer that also finds duplicate files by their contents. Free with a Bravely account.
   * Website: [bravely.dev/diskaroo](https://bravely.dev/diskaroo)
   * Download: [Download](https://bravely.dev/downloads/Diskaroo.dmg)
@@ -404,6 +410,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **HyperDock** - Windows 7 style preview of open windows/applications and more.
   * Website: [bahoom.com/hyperdock](https://bahoom.com/hyperdock/)
   * Download: [Download](https://bahoom.com/hyperdock/download)
+* **IdleScreen** - Free, open-source screen saver that draws procedural scenes or a live camera as animated characters. macOS 26+, Apple silicon.
+  * Website: [idlescreen.codeswhat.com](https://idlescreen.codeswhat.com)
+  * Releases: [Releases](https://github.com/CodesWhat/idlescreen/releases)
 * **Iruka** - Native file manager with dual panes, previews, and a terminal that follows your folder. Paid, with a 30-day free trial.
   * Website: [iruka.sh](https://iruka.sh)
 * **iTerm2** - A terminal emulator for Mac OS X that does amazing things.
