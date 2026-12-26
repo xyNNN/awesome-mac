@@ -579,6 +579,8 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **MacPad** - Native tabbed editor with draft recovery, pinned notes and Windows Notepad-style controls. Open source, Apple silicon.
   * Website: [github.com/nks-hub/nks-macpad](https://github.com/nks-hub/nks-macpad)
   * Releases: [Releases](https://github.com/nks-hub/nks-macpad/releases)
+* **Markdific** - Markdown viewer and editor with visual editing, split view, Quick Look previews, and PDF, Word and HTML export. Free to read, one-time purchase to edit.
+  * Website: [markdific.com](https://markdific.com/)
 * **Markdly** - Native markdown editor with live preview, Mermaid diagrams and math, and HTML, PDF, Word, EPUB and slide export. $19.99 once.
   * Website: [bravely.dev/markdly](https://bravely.dev/markdly)
   * Download: [Download](https://bravely.dev/downloads/Markdly.dmg)
