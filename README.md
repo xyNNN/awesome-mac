@@ -344,6 +344,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
   * Website: [mouthtype.app](https://mouthtype.app)
   * Releases: [Releases](https://github.com/CodesWhat/mouthtype/releases)
 
+* **AiBOX** - Portable single-file installer that downloads, verifies, and configures 48 desktop AI apps on macOS.
+  * Website: [aibox.im](https://aibox.im/)
+
 ## Utilities
 *A list of tools to ease up your work with Mac OS X*
 
