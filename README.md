@@ -387,7 +387,7 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
   * Website: [getcmdr.com?r=ghamx](https://getcmdr.com?r=ghamx)
   * Download: [Download](https://getcmdr.com/download)
 * **DawonAX** - Free menu bar app that checks free disk space every 15 minutes, alerts you below a threshold you pick, and keeps a year of daily history on your Mac. macOS 14+, Apple silicon.
-  * Website: [whereisdw.github.io/dawonax-mac](https://whereisdw.github.io/dawonax-mac/?from=xynnn-awesome-mac)
+  * Website: [whereisdw.github.io/dawonax-mac](https://whereisdw.github.io/dawonax-mac/)
   * Releases: [Releases](https://github.com/whereisdw/dawonax-mac/releases)
 * **Dilated** - Free, open-source menu bar app that keeps your Mac awake with timers, triggers and a CLI. macOS 26+, Apple silicon.
   * Website: [dilated.app](https://dilated.app)
