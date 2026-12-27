@@ -634,7 +634,7 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **Mosaic** - Optimise your workflow | Save Time | Boost Productivity.
   * Website: [lightpillar.com/mosaic.html](https://www.lightpillar.com/mosaic.html)
   * Download: [Download](https://www.lightpillar.com/mosaic-download.html)
-* **Riffle – window switcher** - Switch between individual windows on every desktop with live previews and typo-tolerant search. Free, open source (GPL-3.0); macOS 26 or later.
+* **Riffle** - Switch between individual windows on every desktop with live previews and typo-tolerant search. Free, open source (GPL-3.0); macOS 26 or later.
   * Website: [appriffle.com](https://appriffle.com)
   * Releases: [Releases](https://github.com/dorukyksl/riffle/releases)
 * **Screen Divider** - Draw a grid, merge cells into zones and drag windows in to snap them. $12 once.
