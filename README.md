@@ -343,8 +343,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **Mouthtype** - Open-source push-to-talk dictation that transcribes on your Mac and pastes into the current app. macOS 26+, Apple silicon.
   * Website: [mouthtype.app](https://mouthtype.app)
   * Releases: [Releases](https://github.com/CodesWhat/mouthtype/releases)
-* **OfferWoo** - Resume-grounded interview prep app for macOS 15+ Apple Silicon (OS-level screen-share exclusion) with Web fallback (no OS exclusion); 30m/14d trial and one-time US$39.99+ packs.
+* **OfferWoo** - Resume-grounded interview prep and real-time coaching app for macOS.
   * Website: [offerwoo.com/en](https://offerwoo.com/en/)
+  * Download: [Download](https://offerwoo.com/en/download/)
 
 ## Utilities
 *A list of tools to ease up your work with Mac OS X*
