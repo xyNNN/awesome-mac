@@ -392,6 +392,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
   * Releases: [Releases](https://github.com/bucabay/breathing-room-app/releases)
 * **CafeSignal** - Free menu bar app that checks café and guest Wi-Fi really works, spots captive sign-in pages, ranks nearby open networks, and helps fill routine visitor sign-in forms.
   * Website: [cafesignal.com](https://cafesignal.com/)
+* **CapyBar** - Free, open-source menu bar manager for macOS 27 that hides other apps' icons and opens them from a panel.
+  * Website: [stepn1k.github.io/CapyBar](https://stepn1k.github.io/CapyBar/)
+  * Releases: [Releases](https://github.com/stepn1k/CapyBar/releases)
 * **CineNotch** - Docks Safari and Chrome Picture in Picture into the MacBook notch so the video isn't over your work. Paid, open source (GPLv3).
   * Website: [cinenotch.cam](https://cinenotch.cam)
   * Releases: [Releases](https://github.com/NikOneZ1/cinenotch/releases)
