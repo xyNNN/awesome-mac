@@ -368,6 +368,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
   * Website: [offerwoo.com/en](https://offerwoo.com/en/)
   * Download: [Download](https://offerwoo.com/en/download/)
 
+* **AiBOX** - Portable single-file installer that downloads, verifies, and configures 48 desktop AI apps on macOS.
+  * Website: [aibox.im](https://aibox.im/)
+
 ## Utilities
 *A list of tools to ease up your work with Mac OS X*
 
