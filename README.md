@@ -579,6 +579,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **Selkie** - Turns the edges of the trackpad into sliders: hold right ⌘ and slide for volume and brightness. Free and open source.
   * Website: [yorben.me/selkie](https://yorben.me/selkie/)
   * Releases: [Releases](https://github.com/Yvsleyen00941/Selkie/releases)
+* **Xiaoer Omia** - Local Mac/Win viewer for STEP, 2D DWG/DXF, SKP, Rhino & 150+ formats, zero uploads. Website: free tier + 5 shared pro files ($19.90 once); MAS: paid full app.
+  * Website: [xiaoeromia.com/step-viewer](https://xiaoeromia.com/step-viewer)
+  * Mac App Store: [Mac App Store](https://apps.apple.com/app/id6808582772)
 
 ## Security
 *Encryption, Password Manager and other tools for your safety*
