@@ -250,6 +250,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **Louppe** - Free, open-source photo and video culling for Mac. Review folders and memory cards, mark keepers with the keyboard, and copy the selected originals.
   * Website: [louppe.eu](https://louppe.eu/)
   * Mac App Store: [Mac App Store](https://apps.apple.com/app/louppe/id6820131477)
+* **Musepool** - Visual reference library that keeps saved images, videos, 3D models and web pages in a folder on your Mac and finds them again by description. Free, with paid cloud sync.
+  * Website: [musepool.art](https://musepool.art/en)
+  * Download: [musepool.art/download/mac](https://musepool.art/download/mac)
 * **OrkasVideoStudio** - MIT-licensed, local-first CLI and MCP toolkit for coding agents to compose and edit videos from editable plan.json timelines.
   * Website: [github.com/Orkas-AI/Orkas-VideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio)
 * **VibeRoll** - Edits a raw talking-head video into a vertical reel with word-synced captions, b-roll and cut silences, running locally on your Mac. $29 once.
