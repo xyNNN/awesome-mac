@@ -490,6 +490,8 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **Proxy Workbench** - Free, open-source VPN and free proxy utility that checks public server connections locally (Apple silicon and Intel).
   * Website: [proxyworkbench.com](https://proxyworkbench.com/)
   * Releases: [Releases](https://github.com/DavidVoitenko/proxy-workbench/releases)
+* **Qesture** - Menu bar app with trackpad gestures, a 2D grid of Spaces, a window switcher and smooth mouse scrolling. $9.99 once, 14-day free trial; macOS 26 or later on Apple silicon.
+  * Website: [qesture.com](https://qesture.com)
 * **Remio** - Remote desktop for reaching this Mac from an iPhone, iPad, Android device or another computer. Closed source; free, with a paid Pro tier.
   * Website: [remio.net](https://remio.net)
 * **Reroute** - Link router that acts as the default browser and opens each link in the browser its per-site rule picks; links with no rule bring up a small picker. $1.99 once.
