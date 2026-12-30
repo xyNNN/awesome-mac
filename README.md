@@ -579,6 +579,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **Selkie** - Turns the edges of the trackpad into sliders: hold right ⌘ and slide for volume and brightness. Free and open source.
   * Website: [yorben.me/selkie](https://yorben.me/selkie/)
   * Releases: [Releases](https://github.com/Yvsleyen00941/Selkie/releases)
+* **WellSnap** - Pin a screenshot above another window, add numbered notes and copy several captures as one image.
+  * Website: [wellsnap.net](https://wellsnap.net/)
+  * Download: [Download](https://wellsnap.net/download-for-mac/)
 
 ## Security
 *Encryption, Password Manager and other tools for your safety*
