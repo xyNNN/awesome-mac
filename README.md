@@ -419,7 +419,7 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **Dilated** - Free, open-source menu bar app that keeps your Mac awake with timers, triggers and a CLI. macOS 26+, Apple silicon.
   * Website: [dilated.app](https://dilated.app)
   * Releases: [Releases](https://github.com/CodesWhat/dilated/releases)
-* **Diskaroo** - Treemap and sunburst disk space visualizer that also finds duplicate files by their contents. Free with a Bravely account.
+* **Diskaroo** - Treemap and sunburst disk space visualizer that also finds duplicate files by their contents. $19.99 once.
   * Website: [bravely.dev/diskaroo](https://bravely.dev/diskaroo)
   * Download: [Download](https://bravely.dev/downloads/Diskaroo.dmg)
 * **Dusty** - A free, open-source menu bar cleaner for safe macOS caches, logs, and developer artifacts.
