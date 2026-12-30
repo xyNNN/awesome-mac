@@ -364,6 +364,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **Mouthtype** - Open-source push-to-talk dictation that transcribes on your Mac and pastes into the current app. macOS 26+, Apple silicon.
   * Website: [mouthtype.app](https://mouthtype.app)
   * Releases: [Releases](https://github.com/CodesWhat/mouthtype/releases)
+* **Notchi** - Local-first personal AI assistant for Mac that lives in the notch/menu bar, with chat, web search and 50+ connected apps (e.g. Gmail, Google Calendar, Notion, GitHub), managed models plus BYOK (bring your own API key); macOS 14+.
+  * Website: [notch.website](https://notch.website)
+
 * **OfferWoo** - Resume-grounded interview prep and real-time coaching app for macOS.
   * Website: [offerwoo.com/en](https://offerwoo.com/en/)
   * Download: [Download](https://offerwoo.com/en/download/)
