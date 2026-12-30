@@ -611,6 +611,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
   * Mac App Store: [Mac App Store](https://apps.apple.com/us/app/bbedit/id404009241?mt=12)
 * **Emacs** - Emacs is console based editor and highly customizable.
   * Website: [emacswiki.org/emacs/EmacsForMacOS](https://www.emacswiki.org/emacs/EmacsForMacOS)
+* **Folia for Mac** - Markdown editor that lets you keep a note above other apps and save it as a plain file. One-time purchase after a three-day trial.
+  * Website: [www.foliapad.com](https://www.foliapad.com/)
+  * Download: [Download](https://www.foliapad.com/download)
 * **LocArk** - Local-first workspace for offline Markdown notes and password records, with optional Pro boards and mind maps.
   * Website: [locark.com](https://locark.com/)
   * Mac App Store: [Mac App Store](https://apps.apple.com/us/app/locark-private-workspace/id6762795586)
