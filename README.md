@@ -306,7 +306,7 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **Yap** - Voice dictation that types into any app, with speech recognized on the Mac. Paid after a free trial.
   * Website: [yapapp.cc](https://yapapp.cc)
   * Download: [Download](https://yapapp.cc/download)
-* **SayCopyPaste** - Dictation that lands on your clipboard: hold your key, talk, let go, and paste the words anywhere. Nothing is auto-pasted. From $9.99/month.
+* **SayCopyPaste** - Dictation that lands on your clipboard: hold your key, talk, let go, and paste the words anywhere. From $9.99/month.
   * Website: [bravely.dev/saycopypaste](https://bravely.dev/saycopypaste)
   * Download: [Download](https://bravely.dev/downloads/SayCopyPaste.dmg)
 * **shepetal** - Dictation for the Mac. Hold a key, talk, and the text goes where the cursor is in any app. It also takes meeting notes, and speech recognition runs on the Mac.
