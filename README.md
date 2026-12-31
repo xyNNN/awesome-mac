@@ -65,6 +65,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
   * Releases: [Releases](https://github.com/logicplanes/kaeso/releases)
 * **Kilobat CLI** - macOS command-line network diagnostics and monitoring with JSON output and a local MCP server.
   * Website: [github.com/seifip/kilobat-cli](https://github.com/seifip/kilobat-cli)
+* **Moordeck** - Run separate Chromium workspaces to test a website with different browser profiles.
+  * Website: [moordeck.com](https://moordeck.com/)
+  * Download: [Download](https://moordeck.com/download)
 * **NKS WebDev Console** - Local web development environment that runs Apache, PHP, MySQL or MariaDB, SSL certificates and .test domains for each site.
   * Website: [github.com/nks-hub/webdev-console](https://github.com/nks-hub/webdev-console)
   * Releases: [Releases](https://github.com/nks-hub/webdev-console/releases)
