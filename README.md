@@ -288,6 +288,8 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **AI Dictation** - Open-source voice-to-text app with a global shortcut, offline recognition on supported Macs, and optional cloud transcription and cleanup.
   * Website: [aidictation.com](https://aidictation.com/)
   * Download: [Download](https://aidictation.com/download)
+* **Aloud** - Native Mac app that reads selected text, PDFs, screenshots and web articles aloud, with a word-by-word highlight.
+  * Website: [aloudapp.app](https://aloudapp.app)
 * **Orkas** - Open-source, local-first desktop AI workforce coordinated by a Commander through one chat.
   * Website: [orkas.ai?source=gh_xynnn](https://orkas.ai/?source=gh_xynnn)
   * Download: [Download](https://orkas.ai/download/)
