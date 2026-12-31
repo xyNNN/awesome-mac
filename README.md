@@ -579,6 +579,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **Selkie** - Turns the edges of the trackpad into sliders: hold right ⌘ and slide for volume and brightness. Free and open source.
   * Website: [yorben.me/selkie](https://yorben.me/selkie/)
   * Releases: [Releases](https://github.com/Yvsleyen00941/Selkie/releases)
+* **Ember** - Shows which app is making your Mac hot or filling its memory, with a short glow on that app's window. Free and open source.
+  * Website: [yorben.me/ember](https://yorben.me/ember/)
+  * Releases: [Releases](https://github.com/Yvsleyen00941/Ember/releases)
 
 ## Security
 *Encryption, Password Manager and other tools for your safety*
