@@ -203,6 +203,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 ## Music
 *Apps to listen to your music*
 
+* **Lyrimuse** - Word-synced lyrics for Apple Music, Spotify and 28 more players, shown on the desktop, in the menu bar, under the notch or on the Touch Bar. Free and open source.
+  * Website: [yudaotor.github.io/lyrimuse](https://yudaotor.github.io/lyrimuse/)
+  * Releases: [Releases](https://github.com/Yudaotor/lyrimuse/releases)
 * **Petunia** - Unofficial YouTube Music app with synced lyrics and video, in a window that takes the colors of whatever is playing. Free and open source.
   * Website: [petunia.tuguidragos.com](https://petunia.tuguidragos.com/)
   * Releases: [Releases](https://github.com/TuguiDragos/Petunia/releases)
