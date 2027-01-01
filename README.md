@@ -471,6 +471,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **MagicInput** - Share one keyboard and mouse between a Mac and a Windows PC, or two Macs, by moving the pointer past the screen edge, with clipboard sync and file transfer. Free for personal use.
   * Website: [bullfighterstudio.com/magicinput](https://bullfighterstudio.com/magicinput)
   * Releases: [Releases](https://github.com/betoxf/Magicinput/releases)
+* **modaShot** - Free, open-source screenshot, scrolling capture, annotation, OCR, GIF and screen recording app for Apple silicon Macs.
+  * Website: [modainnovation.com/modashot](https://modainnovation.com/modashot)
+  * Releases: [Releases](https://github.com/ModaInnovation/modashot/releases)
 * **Mole** - Native cleaner for caches and app leftovers, uninstaller and disk analyzer that lists everything before deleting. One-time purchase, with a free open-source CLI.
   * Website: [mole.fit](https://mole.fit)
   * Download: [Download](https://mole.fit/Mole.dmg)
