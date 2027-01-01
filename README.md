@@ -661,6 +661,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **Magnet** - Magnet keeps your workspace organized.
   * Website: [magnet.crowdcafe.com](https://magnet.crowdcafe.com)
   * Mac App Store: [Mac App Store](https://apps.apple.com/us/app/magnet/id441258766?mt=12)
+* **modaTile** - Free, open-source window manager that snaps windows by dragging or with shortcuts, with custom layouts and window groups.
+  * Website: [modainnovation.com/modatile](https://modainnovation.com/modatile)
+  * Releases: [Releases](https://github.com/ModaInnovation/modatile/releases)
 * **Moom** - Move and zoom windows.
   * Website: [manytricks.com/moom](https://manytricks.com/moom/)
   * Download: [Download](https://manytricks.com/download/moom)
