@@ -579,6 +579,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **Selkie** - Turns the edges of the trackpad into sliders: hold right ⌘ and slide for volume and brightness. Free and open source.
   * Website: [yorben.me/selkie](https://yorben.me/selkie/)
   * Releases: [Releases](https://github.com/Yvsleyen00941/Selkie/releases)
+* **Yado** - Native Mac app for managing your iPhone and iPad (duplicate photo cleanup, verified exports, local encrypted backups, IPA versions) plus free iPhone-to-Mac proximity lock, unlock, trackpad and presentation remote. One-time purchase, with free tries and always-free companion tools.
+  * Website: [yado.house](https://yado.house/)
+  * Download: [Download](https://yado.house/download)
 
 ## Security
 *Encryption, Password Manager and other tools for your safety*
