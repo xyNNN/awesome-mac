@@ -468,6 +468,8 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **MacOSCleaner** - Native cleaner, app uninstaller, and Privacy Inspector for Apple Silicon that shows everything before deleting. Free for personal non-commercial use; source-available (GPLv3 + Commons Clause).
   * Website: [alextkdev.github.io/MacOSCleaner](https://alextkdev.github.io/MacOSCleaner/)
   * Releases: [Releases](https://github.com/AlexTkDev/MacOSCleaner/releases/latest)
+* **Magic Dock** - Customizable Dock for macOS with app workspaces and widgets.
+  * Website: [magicdock.app](https://magicdock.app/)
 * **MagicInput** - Share one keyboard and mouse between a Mac and a Windows PC, or two Macs, by moving the pointer past the screen edge, with clipboard sync and file transfer. Free for personal use.
   * Website: [bullfighterstudio.com/magicinput](https://bullfighterstudio.com/magicinput)
   * Releases: [Releases](https://github.com/betoxf/Magicinput/releases)
