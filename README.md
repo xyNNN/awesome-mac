@@ -480,6 +480,8 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **Needle** - Shows what's playing in the empty corner beside the Dock, with the album cover. Free and open source.
   * Website: [yorben.me/needle](https://yorben.me/needle/)
   * Releases: [Releases](https://github.com/Yvsleyen00941/Needle/releases)
+* **NotchNook Pro** - MacBook notch panel with media controls, a file shelf, and live status for Claude Code and Codex.
+  * Website: [notchnook.pro](https://notchnook.pro/)
 * **Onyx** - The multifunction Utility.
   * Website: [titanium-software.fr/en/onyx.html](https://www.titanium-software.fr/en/onyx.html)
 * **Pake** - Turn any website into a lightweight Mac app with its own icon, window and Dock entry. Two apps free, then $15 once.
