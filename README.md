@@ -611,6 +611,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
   * Mac App Store: [Mac App Store](https://apps.apple.com/us/app/bbedit/id404009241?mt=12)
 * **Emacs** - Emacs is console based editor and highly customizable.
   * Website: [emacswiki.org/emacs/EmacsForMacOS](https://www.emacswiki.org/emacs/EmacsForMacOS)
+* **Leafspan** - Native local-first Markdown and PDF workspace with live preview, page-level PDF backlinks, and canvas mind maps stored as plain local folders.
+  * Website: [moretea-lab.tech/en/leafspan](https://moretea-lab.tech/en/leafspan/)
+  * Mac App Store: [Mac App Store](https://apps.apple.com/app/id6831932674)
 * **LocArk** - Local-first workspace for offline Markdown notes and password records, with optional Pro boards and mind maps.
   * Website: [locark.com](https://locark.com/)
   * Mac App Store: [Mac App Store](https://apps.apple.com/us/app/locark-private-workspace/id6762795586)
