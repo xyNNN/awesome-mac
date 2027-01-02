@@ -428,6 +428,8 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **Fader** - Menu bar mixer that sets the volume and output device for each app separately.
   * Website: [fader.pantafive.dev](https://fader.pantafive.dev)
   * Releases: [Releases](https://github.com/pantafive/fader/releases)
+* **FineDot** - Native Mac-to-Mac remote desktop for Apple Silicon over LAN or Tailscale with end-to-end encryption, 4:2:2 10-bit text clarity, native IME, and bidirectional text and image clipboard.
+  * Website: [finedot.app](https://finedot.app)
 * **Fluid** - Turn Your Favorite Web Apps into Real Mac Apps.
   * Website: [fluidapp.com](http://fluidapp.com)
 * **Frostline** - Lets it snow on your desktop: snow piles up on top of every window, and a little red snowplow comes by to push it off. Also for Windows. Free and open source.
