@@ -530,6 +530,8 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **Usagebar** - Free native macOS menu bar app that shows Claude Code, Codex, Cursor, Kimi Code, z.ai, Qwen and DeepSeek usage limits, plus when they reset.
   * Website: [bullfighterstudio.com/usagebar](https://bullfighterstudio.com/usagebar)
   * Releases: [Releases](https://github.com/betoxf/Usagebar/releases)
+* **Lo-Rain** - Live weather app with animated wallpapers that reflect local conditions.
+  * Website: [lorain.app](https://lorain.app/)
 * **Velvane** - Live wallpaper for the Mac, with clocks, text and pictures you can place on the desktop.
   * Website: [github.com/aonetimeusername/velvane](https://github.com/aonetimeusername/velvane)
   * Releases: [Releases](https://github.com/aonetimeusername/velvane/releases)
